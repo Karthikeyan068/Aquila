@@ -1,0 +1,6 @@
+target-version = "py311"
+line-length = 120
+
+[lint]
+# FastAPI Depends() in signature defaults, broad API boundary catches, and naive UTC timestamps are intentional here
+ignore = ["B008", "BLE001", "DTZ003"]
